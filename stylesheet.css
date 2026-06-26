@@ -1,0 +1,142 @@
+/* -*- mode: css; -*- */
+/**
+ * LXMusic Topbar — Stylesheet
+ *
+ * Styling for the panel widget and popup menu.
+ * Uses GNOME Shell system classes for native look integration.
+ */
+
+/* ---- Panel button ---- */
+.lxmusic-panel-button {
+    spacing: 4px;
+    padding: 0 4px;
+}
+
+.lxmusic-icon {
+    font-size: 14px;
+}
+
+.lxmusic-icon.playing {
+    color: #78aeed;
+}
+
+.lxmusic-icon.paused {
+    color: #e5c07b;
+}
+
+.lxmusic-icon.disconnected {
+    color: #666;
+}
+
+.lxmusic-panel-label {
+    font-size: 11px;
+    color: #dcdcdc;
+    max-width: 200px;
+}
+
+/* ---- Popup ---- */
+.lxmusic-popup {
+    padding: 10px 12px;
+    min-width: 280px;
+    max-width: 340px;
+    spacing: 8px;
+}
+
+/* ---- Track info row ---- */
+.lxmusic-track-info {
+    spacing: 10px;
+    padding-bottom: 6px;
+}
+
+.lxmusic-cover {
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.lxmusic-track-name {
+    font-size: 14px;
+    font-weight: bold;
+    color: #dcdcdc;
+    margin-bottom: 2px;
+}
+
+.lxmusic-track-artist {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 1px;
+}
+
+.lxmusic-track-album {
+    font-size: 11px;
+    color: #888;
+}
+
+/* ---- Progress ---- */
+.lxmusic-progress {
+    spacing: 4px;
+    padding: 4px 0;
+}
+
+.lxmusic-progress-bar {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 2px;
+}
+
+.lxmusic-progress-fill {
+    background-color: #78aeed;
+    border-radius: 2px;
+}
+
+.lxmusic-time-labels {
+    font-size: 10px;
+    color: #777;
+}
+
+/* ---- Lyrics ---- */
+.lxmusic-lyric-section {
+    padding: 8px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.lxmusic-lyric-current {
+    font-size: 14px;
+    color: #78aeed;
+    text-align: center;
+}
+
+/* ---- Controls ---- */
+.lxmusic-controls {
+    spacing: 12px;
+    padding-top: 8px;
+}
+
+.lxmusic-ctrl-btn {
+    font-size: 20px;
+    border-radius: 20px;
+    padding: 6px 12px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #dcdcdc;
+}
+
+.lxmusic-ctrl-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.lxmusic-ctrl-btn:active {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.lxmusic-ctrl-btn.play-btn {
+    font-size: 24px;
+    padding: 8px 16px;
+}
+
+/* ---- Disconnected ---- */
+.lxmusic-disconnected {
+    font-size: 12px;
+    color: #e06c75;
+    text-align: center;
+    padding: 12px;
+}

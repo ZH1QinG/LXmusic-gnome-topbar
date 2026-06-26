@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.lxmusic-topbar"
+          path="/org/gnome/shell/extensions/lxmusic-topbar/">
+
+    <key name="api-port" type="i">
+      <default>23330</default>
+      <summary>LXMusic API port</summary>
+      <description>The TCP port on which LXMusic's Open API server listens (default 23330). Change this only if you have configured LXMusic to use a different port.</description>
+    </key>
+
+    <key name="poll-interval" type="i">
+      <default>1</default>
+      <summary>Poll interval in seconds</summary>
+      <description>How often to poll LXMusic for playback status. Lower values give more responsive lyrics but increase CPU usage slightly.</description>
+    </key>
+
+  </schema>
+</schemalist>

@@ -1,0 +1,9 @@
+{
+  "name": "LXMusic Topbar Controller",
+  "description": "Adds an LXMusic playback widget to the GNOME top panel. Shows real-time lyrics and provides playback controls (previous, play/pause, next).\n\nRequires LXMusic desktop app (v2.7.0+) with Open API enabled in settings.",
+  "uuid": "lxmusic-topbar@toside.cn",
+  "url": "https://github.com/lyswhut/lx-music-desktop",
+  "shell-version": ["45", "46", "47", "48"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 1
+}
